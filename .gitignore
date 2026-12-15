@@ -26,5 +26,8 @@ coverage.*
 config.yaml
 *.local.yaml
 
+# Local agent config
+.claude/settings.local.json
+
 .secrets/
 .worktrees/
